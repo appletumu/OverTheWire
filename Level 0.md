@@ -1,4 +1,4 @@
-- Commands used: `ls, cat`
+Commands used: `ls, cat`
 
 1. Logged into `ssh` using port 2220
 2. Used `ls` to see available files
