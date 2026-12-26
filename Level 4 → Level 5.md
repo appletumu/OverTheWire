@@ -1,4 +1,4 @@
-Commands used: `cd, ls, cat`
+Commands used: `cd, ls, cat, file`
 
 1. Logged into `ssh` using port 2220
 2. Use `cd` to go into the `inhere` directors
@@ -18,3 +18,17 @@ file: Cannot open `ile08' (No such file or directory)
 file: Cannot open `ile09' (No such file or directory)
 ```
 4. Used `file ./*` to fix the issue
+```
+bandit4@bandit:~/inhere$ file ./*
+./-file00: data
+./-file01: data
+./-file02: Non-ISO extended-ASCII text, with NEL line terminators, with escape sequences
+./-file03: data
+./-file04: data
+./-file05: data
+./-file06: data
+./-file07: ASCII text
+./-file08: data
+./-file09: Non-ISO extended-ASCII text, with no line terminators
+```
+4. Viewed file 7 using `cat`
