@@ -17,7 +17,7 @@ file: Cannot open `ile07' (No such file or directory)
 file: Cannot open `ile08' (No such file or directory)
 file: Cannot open `ile09' (No such file or directory)
 ```
-4. Used `file ./*` to fix the issue
+5. Used `file ./*` to fix the issue
 ```
 bandit4@bandit:~/inhere$ file ./*
 ./-file00: data
@@ -31,4 +31,4 @@ bandit4@bandit:~/inhere$ file ./*
 ./-file08: data
 ./-file09: Non-ISO extended-ASCII text, with no line terminators
 ```
-4. Viewed file 7 using `cat`
+6. Viewed file 7 using `cat`
