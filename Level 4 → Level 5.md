@@ -4,7 +4,7 @@ Commands used: `cd, ls, cat`
 2. Use `cd` to go into the `inhere` directors
 3. Used `ls` to view all files
 4. Tried `file *` to view all the files, however the names were cropped out due to starting with a hyphen
-```
+```cmd
 bandit4@bandit:~/inhere$ file *
 file: Cannot open `ile00' (No such file or directory)
 file: Cannot open `ile01' (No such file or directory)
